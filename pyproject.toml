@@ -1,0 +1,5 @@
+[project]
+name = "audit-trail-py"
+version = "0.1.0"
+description = "An in-memory audit log service backed by stdlib http.server with secondary indexes and validation"
+requires-python = ">=3.11"
